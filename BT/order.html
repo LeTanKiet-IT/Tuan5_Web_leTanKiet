@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Order Online</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: url('img/bg-home.jpg') no-repeat center center/cover;
+            height: 100vh;
+        }
+        
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background: #000;
+            color: white;
+        }
+        
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            font-family: "Lucida Handwriting", cursive;
+        }
+        
+        .menu a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .nav-right button {
+            background: #f1c40f;
+            border: none;
+            padding: 8px 18px;
+            border-radius: 20px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        /* Modal Overlay */
+        
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        /* Modal Box */
+        
+        .modal {
+            background: #fff;
+            padding: 20px 30px;
+            border-radius: 5px;
+            width: 400px;
+            position: relative;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .modal h2 {
+            margin-top: 0;
+            margin-bottom: 15px;
+            color: #f1c40f;
+            font-family: "Lucida Handwriting", cursive;
+        }
+        
+        .modal input[type="tel"],
+        .modal input[type="email"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #f1c40f;
+            border-radius: 5px;
+            outline: none;
+        }
+        
+        .modal label {
+            display: block;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+        /* Buttons */
+        
+        .modal .buttons {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+        
+        .modal button {
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        
+        .btn-order {
+            background: #f1c40f;
+        }
+        
+        .btn-close {
+            background: #ccc;
+        }
+        /* Close Icon */
+        
+        .close-icon {
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- NAV -->
+    <div class="nav">
+        <div class="logo">Feane</div>
+        <div class="menu">
+            <a href="home.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="book.html">Book Table</a>
+        </div>
+        <div class="nav-right">
+            <a href="order.html"><button class="active">Order Online</button></a>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="overlay">
+        <div class="modal">
+            <span class="close-icon">&times;</span>
+            <h2>Order</h2>
+            <form>
+                <input type="tel" placeholder="Telephone" required>
+                <input type="email" placeholder="Email" required>
+                <label><input type="checkbox"> Check me out</label>
+                <div class="buttons">
+                    <button type="submit" class="btn-order">Order</button>
+                    <button type="button" class="btn-close">Close</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+</body>
+
+</html>

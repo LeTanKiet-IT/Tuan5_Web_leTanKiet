@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Feane — Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="nav">
+        <div class="logo">Feane</div>
+
+        <nav class="menu">
+            <a href="home.html">HOME</a>
+            <a href="menu.html" class="active">MENU</a>
+            <a href="about.html">ABOUT</a>
+            <a href="book.html">BOOK TABLE</a>
+        </nav>
+
+        <div class="nav-right">
+            <a href="order.html"><button class="order-btn">Order Online</button></a>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2 class="page-title">Our Menu</h2>
+
+        <div class="filter-row">
+            <button class="pill active">All</button>
+            <button class="pill">Burger</button>
+            <button class="pill">Pizza</button>
+            <button class="pill">Pasta</button>
+            <button class="pill">Fries</button>
+        </div>
+
+        <div class="menu-grid">
+            <!-- Card 1 -->
+            <article class="card">
+                <div class="card-top">
+                    <img src="/img/f1.png" alt="Delicious Pizza">
+                </div>
+
+                <div class="card-bottom">
+                    <h3 class="card-title">Delicious Pizza</h3>
+                    <p class="card-desc">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque.</p>
+
+                    <div class="card-footer">
+                        <div class="price">$20</div>
+                        <button class="cart-btn" aria-label="Add to cart">🛒</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="card">
+                <div class="card-top">
+                    <img src="/img/f2.png" alt="Delicious Burger">
+                </div>
+
+                <div class="card-bottom">
+                    <h3 class="card-title">Delicious Burger</h3>
+                    <p class="card-desc">Tempora ex doloremque, labore, sunt repellat dolore iste magni quos nihil ducimus libero ipsam.</p>
+
+                    <div class="card-footer">
+                        <div class="price">$15</div>
+                        <button class="cart-btn" aria-label="Add to cart">🛒</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="card">
+                <div class="card-top">
+                    <img src="/img/f3.png" alt="Delicious Pizza 2">
+                </div>
+
+                <div class="card-bottom">
+                    <h3 class="card-title">Delicious Pizza</h3>
+                    <p class="card-desc">Quos nihil ducimus libero ipsam, magnam voluptatem repellendus sed eaque.</p>
+
+                    <div class="card-footer">
+                        <div class="price">$17</div>
+                        <button class="cart-btn" aria-label="Add to cart">🛒</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">© 2025 Feane</footer>
+</body>
+
+</html>

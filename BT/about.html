@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>About Us</title>
+    <link rel="stylesheet" href="style_home.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #1f232b;
+            color: #fff;
+        }
+        /* thanh nav (giữ style cũ của bạn) */
+        
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 60px;
+            background: linear-gradient(to right, #111, #333);
+        }
+        
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: white;
+            font-family: cursive;
+        }
+        
+        .menu a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: white;
+            font-size: 15px;
+            font-weight: 500;
+        }
+        
+        .menu a.active {
+            color: #ffcc00;
+        }
+        
+        .nav-right button {
+            background: #ffcc00;
+            border: none;
+            padding: 8px 18px;
+            border-radius: 20px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        /* --- ABOUT --- */
+        
+        .about-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 10%;
+            gap: 60px;
+            background-color: #1f232b;
+            min-height: 80vh;
+        }
+        
+        .about-left img {
+            max-width: 380px;
+            height: auto;
+        }
+        
+        .about-right {
+            max-width: 500px;
+        }
+        
+        .about-right h2 {
+            font-size: 28px;
+            font-style: italic;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        
+        .about-right p {
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            color: #ddd;
+        }
+        
+        .about-right button {
+            background: #ffcc00;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- NAV -->
+    <div class="nav">
+        <div class="logo">Feane</div>
+        <div class="menu">
+            <a href="home.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html" class="active">About</a>
+            <a href="book.html">Book Table</a>
+        </div>
+        <div class="nav-right">
+            <a href="order.html"><button>Order Online</button></a>
+        </div>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <div class="about-section">
+        <div class="about-left">
+            <img src="/img/about-img.png" alt="Burger Illustration">
+        </div>
+        <div class="about-right">
+            <h2>We Are Feane</h2>
+            <p>
+                There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum,
+                you need to be sure there isn't anything embarrassing hidden in the middle of text.
+            </p>
+            <button>Read More</button>
+        </div>
+    </div>
+</body>
+
+</html>

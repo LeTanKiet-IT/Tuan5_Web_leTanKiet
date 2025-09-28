@@ -1,0 +1,286 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Great+Vibes&display=swap');
+:root {
+    --bg: #0f1417;
+    --nav-grad: linear-gradient(90deg, #0b0b0b 0%, #202427 60%, #2b3438 100%);
+    --yellow: #f1b412;
+    --muted: #9aa3ab;
+}
+
+
+/* base */
+
+* {
+    box-sizing: border-box
+}
+
+html,
+body {
+    height: 100%
+}
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', Arial, sans-serif;
+    background: #fff;
+    /* page background white like screenshot */
+    color: #111;
+}
+
+
+/* NAV */
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 40px;
+    background: var(--nav-grad);
+    color: #fff;
+}
+
+.logo {
+    font-family: 'Great Vibes', serif;
+    color: #fff;
+    font-size: 20px;
+}
+
+.menu {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}
+
+.menu a {
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 6px 6px;
+}
+
+.menu a.active {
+    color: var(--yellow);
+}
+
+.nav-right button.order-btn {
+    background: var(--yellow);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+/* container + title */
+
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 24px;
+}
+
+.page-title {
+    text-align: center;
+    font-family: 'Great Vibes', serif;
+    font-size: 34px;
+    margin: 10px 0 8px;
+    color: #111;
+}
+
+.filter-row {
+    text-align: center;
+    margin: 18px 0 30px;
+    color: var(--muted);
+}
+
+.pill {
+    background: #111;
+    color: #fff;
+    border-radius: 20px;
+    padding: 8px 14px;
+    border: 0;
+    cursor: pointer;
+    margin-right: 10px;
+    font-weight: 600;
+}
+
+.pill.active {
+    background: #222;
+    color: var(--yellow);
+}
+
+
+/* GRID */
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    align-items: start;
+}
+
+.card {
+    border-radius: 14px;
+    /* cho phép phần trang trí/ nút vươn ra ngoài */
+    overflow: visible;
+    box-shadow: 0 8px 24px rgba(2, 6, 12, 0.08);
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 28px;
+}
+
+
+/* top white area (ảnh) */
+
+.card-top {
+    background: #f3f4f6;
+    padding: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    /* tạo stacking context cho ảnh */
+    z-index: 5;
+    /* đảm bảo phần top nằm trên vòng tròn trang trí */
+}
+
+.card-top img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+    transform: translateY(-6px);
+    position: relative;
+    z-index: 6;
+    /* ảnh luôn nằm trên vòng tròn */
+}
+
+
+/* bottom dark card body */
+
+.card-bottom {
+    position: relative;
+    background: #20282f;
+    color: #e6eef5;
+    padding: 28px 18px 38px 18px;
+    /* tăng padding-top để tránh bị che bởi vòng tròn */
+    border-bottom-left-radius: 14px;
+    border-bottom-right-radius: 14px;
+    z-index: 2;
+}
+
+
+/* decorative small white circle (kích thước nhỏ, không che tiêu đề) */
+
+.card-bottom::before {
+    content: "";
+    position: absolute;
+    top: -26px;
+    /* nằm một nửa vào phần trắng trên */
+    left: 18px;
+    width: 52px;
+    /* giảm kích thước */
+    height: 52px;
+    background: #f3f4f6;
+    border-radius: 50%;
+    box-shadow: 0 8px 18px rgba(2, 6, 12, 0.06);
+    z-index: 3;
+    /* nằm dưới ảnh (ảnh z-index:6) nhưng trên phần dark background */
+    pointer-events: none;
+}
+
+
+/* title + desc */
+
+.card-title {
+    margin: 0 0 8px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #ffffff;
+    user-select: none;
+    /* tránh bị bôi xanh khi click/chọn */
+}
+
+.card-desc {
+    margin: 0;
+    font-size: 13px;
+    color: #aab3ba;
+    line-height: 1.35;
+    margin-bottom: 18px;
+}
+
+
+/* footer with price and cart (cart button overlaps under the dark area) */
+
+.card-footer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+    min-height: 36px;
+}
+
+.price {
+    font-weight: 800;
+    color: var(--yellow);
+    font-size: 16px;
+}
+
+
+/* circular cart button (vị trí và kích thước chuẩn) */
+
+.cart-btn {
+    position: absolute;
+    right: 16px;
+    bottom: -22px;
+    /* overlap nhẹ ngoài đáy card */
+    width: 46px;
+    height: 46px;
+    background: var(--yellow);
+    color: #111;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    z-index: 7;
+    /* luôn nổi trên cùng */
+}
+
+
+/* responsive tweak */
+
+@media (max-width:1000px) {
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width:640px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    .card-top img {
+        width: 120px;
+        height: 120px;
+    }
+    .card-bottom::before {
+        top: -22px;
+        left: 14px;
+        width: 46px;
+        height: 46px;
+    }
+    .cart-btn {
+        right: 10px;
+        bottom: -18px;
+        width: 40px;
+        height: 40px;
+    }
+}
